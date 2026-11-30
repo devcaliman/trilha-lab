@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Criar conta — Trilha Lab</title>
+<script>document.documentElement.dataset.tema=localStorage.getItem('tema')||(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')</script>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2716%27 fill=%27%23004a8d%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%276%27 fill=%27%23f7941d%27/%3E%3C/svg%3E">
+</head>
+<body class="auth">
+<img class="fundo-nitido" src="https://es.senac.br/admin/data/dynamic/banner_novo_site/38/downloads/79ca752154a5002f0b1e67e9fc97b337.png" alt="">
+<main class="auth-card">
+<div class="auth-topo"><img class="logo-claro" src="https://es.senac.br/assets/img/logo/80anos_oficial.svg" alt="Senac"><img class="logo-escuro" src="https://es.senac.br/assets/img/logo/80anos_Branco.svg" alt="Senac"><span class="marca-nome">Trilha Lab</span></div>
+<form class="auth-corpo" id="fCadastro">
+  <p class="etiqueta">// novo por aqui?</p>
+  <h1>Criar conta</h1>
+  <div class="papeis" role="radiogroup" aria-label="Tipo de conta">
+    <label><input type="radio" name="papel" value="aluno" checked><span>Sou aluno</span></label>
+    <label><input type="radio" name="papel" value="professor"><span>Sou professor</span></label>
+  </div>
+  <label class="campo">Nome completo<input id="nome" required autocomplete="name" placeholder="Como você quer ser chamado"></label>
+  <label class="campo">E-mail<input id="email" type="email" required autocomplete="email" placeholder="voce@email.com"></label>
+  <label class="campo">Senha<span class="senha-box"><input id="senha" type="password" minlength="8" required autocomplete="new-password" placeholder="Mínimo de 8 caracteres"><button type="button" class="olho" aria-label="Mostrar senha" data-icone="eye"></button></span></label>
+  <div class="forca f0" id="forca" aria-live="polite"><i></i><i></i><i></i><i></i><span>Use letras, números e símbolos</span></div>
+  <label class="campo" id="boxCodigo" hidden>Código de professor<input id="codigo" autocomplete="off" placeholder="Fornecido pela coordenação"></label>
+  <input class="mel" id="site" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <label class="aceite"><input type="checkbox" id="aceite" required><span>Li e aceito os <a href="termos.html" target="_blank" rel="noopener">Termos de uso e a Política de privacidade</a>.</span></label>
+  <p class="msg" id="msg" role="alert"></p>
+  <button class="cheio"><span>Criar conta</span></button>
+  <p class="troca">Já tem conta? <a href="login.html">Entrar</a></p>
+</form>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="config.js"></script>
+<script src="shared.js"></script>
+<script src="auth.js"></script>
+</body>
+</html>

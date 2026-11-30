@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Nova senha — Trilha Lab</title>
+<script>document.documentElement.dataset.tema=localStorage.getItem('tema')||(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')</script>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2716%27 fill=%27%23004a8d%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%276%27 fill=%27%23f7941d%27/%3E%3C/svg%3E">
+</head>
+<body class="auth">
+<img class="fundo-nitido" src="https://es.senac.br/admin/data/dynamic/banner_novo_site/38/downloads/79ca752154a5002f0b1e67e9fc97b337.png" alt="">
+<main class="auth-card">
+<div class="auth-topo"><img class="logo-claro" src="https://es.senac.br/assets/img/logo/80anos_oficial.svg" alt="Senac"><img class="logo-escuro" src="https://es.senac.br/assets/img/logo/80anos_Branco.svg" alt="Senac"><span class="marca-nome">Trilha Lab</span></div>
+<form class="auth-corpo" id="fNovaSenha" hidden>
+  <p class="etiqueta">// quase lá</p>
+  <h1>Nova senha</h1>
+  <p class="mudo">Escolha uma senha nova para a sua conta.</p>
+  <label class="campo">Nova senha<span class="senha-box"><input id="nova" type="password" minlength="8" required autocomplete="new-password" placeholder="Mínimo de 8 caracteres"><button type="button" class="olho" aria-label="Mostrar senha" data-icone="eye"></button></span></label>
+  <label class="campo">Repita a senha<input id="nova2" type="password" minlength="8" required autocomplete="new-password"></label>
+  <p class="msg" role="alert"></p>
+  <button class="cheio"><span>Salvar nova senha</span></button>
+</form>
+<div class="auth-corpo" id="aguarde"><p class="etiqueta">// validando link</p><h1>Um instante…</h1><p class="mudo" id="aguarde-msg">Conferindo o seu link de recuperação.</p><p class="troca"><a href="login.html">Voltar para o login</a></p></div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="config.js"></script>
+<script src="shared.js"></script>
+<script src="auth.js"></script>
+</body>
+</html>
